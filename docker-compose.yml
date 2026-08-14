@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    container_name: btsid-frontend
+    ports:
+      - "8080:80"
